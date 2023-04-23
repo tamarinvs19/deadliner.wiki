@@ -1,0 +1,5 @@
+* Single Responsibility Principle - все классы выполняют только связанные задачи во всем проекте
+* Open-Closed Principle - все объекты имеют интерфейс, логика с ними завязана только на интерфейсах (см [все классы в API](https://github.com/tamarinvs19/deadliner/tree/master/Deadliner/Deadliner/Api)
+* Liskov Substitution Principle - например, [здесь](https://github.com/tamarinvs19/deadliner/blob/master/Deadliner/Deadliner/src/ActivityFactory.cs)
+* Interface Segregation Principle - основная логика проекта имеет интерфейсы, например, есть интерфейс `IStorage` и две реализации - in-memory и ado.net [здесь](https://github.com/tamarinvs19/deadliner/tree/master/Deadliner/Deadliner/src/Storage) 
+* Dependency Inversion Principle - все связи реализуются через интерфейсы, например, `Calendar` хранит коллекции задач и событий через интерфейсы [здесь](https://github.com/tamarinvs19/deadliner/blob/master/Deadliner/Deadliner/src/Models/Calendar.cs)
